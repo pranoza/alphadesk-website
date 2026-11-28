@@ -26,9 +26,9 @@ export default function PricingSection({ onOpenDemoModal }: PricingSectionProps)
       id: 'starter',
       name: 'پلن پایه',
       tagline: 'مناسب تیم‌های فروش چابک و در حال شکل‌گیری',
-      monthlyPrice: '۹٬۵۰۰٬۰۰۰',
-      annualMonthlyPrice: '۷٬۶۰۰٬۰۰۰', // 20% off
-      setupFee: '۴۹ میلیون تومان',
+      monthlyPrice: '۱۳٬۵۰۰٬۰۰۰',
+      annualMonthlyPrice: '۱۰٬۸۰۰٬۰۰۰', // 20% off
+      setupFee: '۱۲۰ میلیون تومان',
       userLimit: 'تا ۵ کاربر هم‌زمان',
       popular: false,
       features: [
@@ -46,9 +46,9 @@ export default function PricingSection({ onOpenDemoModal }: PricingSectionProps)
       id: 'pro',
       name: 'پلن حرفه‌ای',
       tagline: 'پیشنهاد برگزیده برای شرکت‌های فعال در حوزه فروش',
-      monthlyPrice: '۱۳٬۵۰۰٬۰۰۰',
-      annualMonthlyPrice: '۱۰٬۸۰۰٬۰۰۰', // 20% off
-      setupFee: '۶۹ میلیون تومان',
+      monthlyPrice: '۱۹٬۵۰۰٬۰۰۰',
+      annualMonthlyPrice: '۱۵٬۶۰۰٬۰۰۰', // 20% off
+      setupFee: '۱۶۰ میلیون تومان',
       userLimit: 'تا ۱۵ کاربر هم‌زمان (+ امکان کاربر اضافه)',
       popular: true,
       badge: 'محبوب‌ترین پلن سازمانی',
