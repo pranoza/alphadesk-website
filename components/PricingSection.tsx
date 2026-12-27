@@ -15,10 +15,10 @@ import {
 } from 'lucide-react';
 
 interface PricingSectionProps {
-  onOpenDemoModal: () => void;
+  onOpenDemoModal?: () => void;
 }
 
-export default function PricingSection({ onOpenDemoModal }: PricingSectionProps) {
+export default function PricingSection({}: PricingSectionProps) {
   const [billingCycle, setBillingCycle] = useState<'monthly' | 'annually'>('monthly');
 
   const plans = [
@@ -213,14 +213,15 @@ export default function PricingSection({ onOpenDemoModal }: PricingSectionProps)
                 </div>
 
                 {/* CTA Button */}
-                <button
-                  type="button"
-                  onClick={onOpenDemoModal}
+                <a
+                  href="https://panel.alphadesk.ir/pricing"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className={`w-full py-3.5 text-xs font-bold rounded-xl transition-all cursor-pointer flex items-center justify-center gap-2 ${plan.ctaStyle}`}
                 >
                   <span>{plan.ctaText}</span>
                   <ArrowLeft className="w-4 h-4" />
-                </button>
+                </a>
               </div>
             );
           })}
