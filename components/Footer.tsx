@@ -1,8 +1,8 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import {
-  Layers,
   Phone,
   Mail,
   MapPin,
@@ -28,8 +28,15 @@ export default function Footer() {
           {/* Brand Info & Mission Statement (col-span-5) */}
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#1DB954] to-[#128a3c] flex items-center justify-center text-black font-black shadow-lg shadow-[#1DB954]/20">
-                <Layers className="w-5 h-5 text-black" strokeWidth={2.4} />
+              <div className="w-10 h-10 rounded-xl bg-white p-1.5 border border-white/20 flex items-center justify-center shadow-md shadow-black/30 overflow-hidden shrink-0">
+                <Image
+                  src="/assets/aistudio/alphadesk-logo_a17e2544.png"
+                  alt="لوگوی آلفادسک"
+                  width={36}
+                  height={36}
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <span className="text-xl font-black text-white">سامانه آلفادسک</span>
             </div>

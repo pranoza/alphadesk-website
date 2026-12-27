@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import Image from 'next/image';
 import {
-  Layers,
   ChevronDown,
   Menu,
   X,
@@ -62,8 +62,16 @@ export default function Navbar({}: NavbarProps) {
               href="#"
               className="flex items-center gap-2.5 shrink-0 group focus:outline-none"
             >
-              <div className="w-8 h-8 rounded-lg bg-[#1DB954] flex items-center justify-center shadow-lg shadow-[#1DB954]/20 group-hover:scale-105 transition-transform">
-                <Layers className="w-4 h-4 text-black" strokeWidth={2.4} />
+              <div className="w-9 h-9 rounded-lg bg-white p-1.5 border border-white/20 flex items-center justify-center shadow-md shadow-black/30 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+                <Image
+                  src="/assets/aistudio/alphadesk-logo_a17e2544.png"
+                  alt="لوگوی آلفادسک"
+                  width={32}
+                  height={32}
+                  priority
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-base font-black tracking-tight text-white group-hover:text-[#1ED760] transition-colors whitespace-nowrap">
